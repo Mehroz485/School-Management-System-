@@ -1,0 +1,36 @@
+{
+    "students": [
+        {
+            "name": "Abdul Rehman",
+            "age": "20",
+            "contact": "31196767677",
+            "roll_no": "1",
+            "email": "rehman@gmail.com",
+            "grades": {
+                "Physics": 70.0,
+                "chemistry": 40.0
+            }
+        },
+        {
+            "name": "Abdul Moez",
+            "age": "20",
+            "contact": "33396767667",
+            "roll_no": "2",
+            "email": "moez@gmail.com",
+            "grades": {
+                "chemistry": 40.0,
+                "maths": 20.0
+            }
+        }
+    ],
+    "teachers": [
+        {
+            "name": "Dr Farooq",
+            "age": "40",
+            "contact": "31198787865",
+            "subject": "DSA",
+            "emp_id": "1",
+            "email": "farooq@gmail.com"
+        }
+    ]
+}
